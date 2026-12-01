@@ -119,6 +119,11 @@ toc:
   status: external
 - include: /tfmodels/vision/_toc.yaml
 
+- heading: "AI assistance"
+  status: new
+- title: "Build with AI assistance"
+  path: /guide/build_with_ai
+
 - heading: "Estimators"
   status: deprecated
 - title: "Estimator overview"
