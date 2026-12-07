@@ -439,6 +439,7 @@ Success: TensorFlow is now installed.
 
 <table>
 <tr><th>Version</th><th>Python version</th><th>Compiler</th><th>Build tools</th></tr>
+<tr><td>tensorflow-2.22.0</td><td>3.10-3.14</td><td>Clang 18.1.8</td><td>Bazel 7.7.0</td></tr>
 <tr><td>tensorflow-2.21.0</td><td>3.10-3.13</td><td>Clang 18.1.8</td><td>Bazel 7.4.1</td></tr>
 <tr><td>tensorflow-2.20.0</td><td>3.9-3.13</td><td>Clang 18.1.8</td><td>Bazel 7.4.1</td></tr>
 <tr><td>tensorflow-2.19.0</td><td>3.9-3.12</td><td>Clang 18.1.8</td><td>Bazel 6.5.0</td></tr>
@@ -483,6 +484,8 @@ Success: TensorFlow is now installed.
 
 <table>
 <tr><th>Version</th><th>Python version</th><th>Compiler</th><th>Build tools</th><th>cuDNN</th><th>CUDA</th></tr>
+<tr><td>tensorflow-2.22.0</td><td>3.10-3.14</td><td>Clang 18.1.8</td><td>Bazel 7.7.0</td><td>9.10</td><td>12.5</td></tr>
+<tr><td>tensorflow-cuda13-2.22.0</td><td>3.11-3.14</td><td>Clang 18.1.8</td><td>Bazel 7.7.0</td><td>9.12</td><td>13.0</td></tr>
 <tr><td>tensorflow-2.21.0</td><td>3.10-3.13</td><td>Clang 18.1.8</td><td>Bazel 7.4.1</td><td>9.3</td><td>12.5</td></tr>
 <tr><td>tensorflow-2.20.0</td><td>3.9-3.13</td><td>Clang 18.1.8</td><td>Bazel 7.4.1</td><td>9.3</td><td>12.5</td></tr>
 <tr><td>tensorflow-2.19.0</td><td>3.9-3.12</td><td>Clang 18.1.8</td><td>Bazel 6.5.0</td><td>9.3</td><td>12.5</td></tr>

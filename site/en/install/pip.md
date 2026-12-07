@@ -528,59 +528,88 @@ The value you specify depends on your Python version.
 
 ## Python version support
 
-WARNING: As of TensorFlow 2.21, Python 3.9 is no longer supported. Please use a supported Python version (e.g., 3.10-3.13).
+WARNING: As of TensorFlow 2.21, Python 3.9 is no longer supported. Please use a supported Python version (e.g., 3.10-3.14).
 
 <table>
   <tr><th>Version</th><th>URL</th></tr>
   <tr class="alt"><td colspan="2">Linux x86</td></tr>
   <tr>
-    <td>Python 3.10 GPU&nbsp;support</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp310-cp310-manylinux_2_27_x86_64.whl</td>
+    <td>Python 3.10 GPU&nbsp;support (CUDA 12)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp310-cp310-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr>
     <td>Python 3.10 CPU-only</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow_cpu-2.21.0-cp310-cp310-manylinux_2_27_x86_64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cpu-2.22.0-cp310-cp310-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr>
-    <td>Python 3.11 GPU&nbsp;support</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp311-cp311-manylinux_2_27_x86_64.whl</td>
+    <td>Python 3.11 GPU&nbsp;support (CUDA 12)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp311-cp311-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr>
     <td>Python 3.11 CPU-only</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow_cpu-2.21.0-cp311-cp311-manylinux_2_27_x86_64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cpu-2.22.0-cp311-cp311-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr>
-    <td>Python 3.12 GPU&nbsp;support</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp312-cp312-manylinux_2_27_x86_64.whl</td> 
+    <td>Python 3.12 GPU&nbsp;support (CUDA 12)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp312-cp312-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr>
     <td>Python 3.12 CPU-only</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/2.20.0/tensorflow_cpu-2.20.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cpu-2.22.0-cp312-cp312-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr>
-    <td>Python 3.13 GPU&nbsp;support</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp313-cp313-manylinux_2_27_x86_64.whl</td> 
+    <td>Python 3.13 GPU&nbsp;support (CUDA 12)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp313-cp313-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr>
     <td>Python 3.13 CPU-only</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow_cpu-2.21.0-cp313-cp313-manylinux_2_27_x86_64.whl</td> 
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cpu-2.22.0-cp313-cp313-manylinux_2_27_x86_64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.14 GPU&nbsp;support (CUDA 12)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp314-cp314-manylinux_2_27_x86_64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.14 CPU-only</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cpu-2.22.0-cp314-cp314-manylinux_2_27_x86_64.whl</td>
+  </tr>
+  <tr class="alt"><td colspan="2">Linux x86 (CUDA 13)</td></tr>
+  <tr>
+    <td>Python 3.11 GPU&nbsp;support (CUDA 13)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cuda13-2.22.0-cp311-cp311-manylinux_2_27_x86_64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.12 GPU&nbsp;support (CUDA 13)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cuda13-2.22.0-cp312-cp312-manylinux_2_27_x86_64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.13 GPU&nbsp;support (CUDA 13)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cuda13-2.22.0-cp313-cp313-manylinux_2_27_x86_64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.14 GPU&nbsp;support (CUDA 13)</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow_cuda13-2.22.0-cp314-cp314-manylinux_2_27_x86_64.whl</td>
   </tr>
   <tr class="alt"><td colspan="2">Linux Arm64 (CPU-only)</td></tr>
   <tr>
     <td>Python 3.10</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp310-cp310-manylinux_2_27_aarch64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp310-cp310-manylinux_2_27_aarch64.whl</td>
   </tr>
   <tr>
     <td>Python 3.11</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp311-cp311-manylinux_2_27_aarch64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp311-cp311-manylinux_2_27_aarch64.whl</td>
   </tr>
   <tr>
     <td>Python 3.12</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp312-cp312-manylinux_2_27_aarch64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp312-cp312-manylinux_2_27_aarch64.whl</td>
   </tr>
   <tr>
     <td>Python 3.13</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp313-cp313-manylinux_2_27_aarch64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp313-cp313-manylinux_2_27_aarch64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.14</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp314-cp314-manylinux_2_27_aarch64.whl</td>
   </tr>
 
   <tr class="alt"><td colspan="2">macOS x86 (CPU-only)</td></tr>
@@ -601,37 +630,45 @@ WARNING: As of TensorFlow 2.21, Python 3.9 is no longer supported. Please use a 
   <tr class="alt"><td colspan="2">macOS Arm64 (CPU-only)</td></tr>
   <tr>
     <td>Python 3.10</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp310-cp310-macosx_12_0_arm64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp310-cp310-macosx_12_0_arm64.whl</td>
   </tr>
   <tr>
     <td>Python 3.11</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp311-cp311-macosx_12_0_arm64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp311-cp311-macosx_12_0_arm64.whl</td>
   </tr>
   <tr>
     <td>Python 3.12</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp312-cp312-macosx_12_0_arm64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp312-cp312-macosx_12_0_arm64.whl</td>
   </tr>
   <tr>
     <td>Python 3.13</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp313-cp313-macosx_12_0_arm64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp313-cp313-macosx_12_0_arm64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.14</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp314-cp314-macosx_12_0_arm64.whl</td>
   </tr>
 
   <tr class="alt"><td colspan="2">Windows (CPU-only)</td></tr>
   <tr>
     <td>Python 3.10</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp310-cp310-win_amd64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp310-cp310-win_amd64.whl</td>
   </tr>
   <tr>
     <td>Python 3.11</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp311-cp311-win_amd64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp311-cp311-win_amd64.whl</td>
   </tr>
   <tr>
     <td>Python 3.12</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp312-cp312-win_amd64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp312-cp312-win_amd64.whl</td>
   </tr>
   <tr>
     <td>Python 3.13</td>
-    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.21.0%22/tensorflow-2.21.0-cp313-cp313-win_amd64.whl</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp313-cp313-win_amd64.whl</td>
+  </tr>
+  <tr>
+    <td>Python 3.14</td>
+    <td class="devsite-click-to-copy">https://storage.googleapis.com/tensorflow/versions/%222.22.0%22/tensorflow-2.22.0-cp314-cp314-win_amd64.whl</td>
   </tr>
 
 </table>
