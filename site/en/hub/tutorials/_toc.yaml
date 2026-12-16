@@ -75,8 +75,6 @@ toc:
   path: /hub/tutorials/spice
 - title: Sound classification
   path: /hub/tutorials/yamnet
-- title: Automatic speech recognition with Wav2Vec2
-  path: /hub/tutorials/wav2vec2_saved_model_finetuning
 
 - heading: "Video Tutorials"
   style: divider
